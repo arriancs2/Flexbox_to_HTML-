@@ -1,0 +1,51 @@
+body {background-color: coral;}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: black;
+}
+
+h1 {font-family: 'Times New Roman', Times, serif; font-size: 48px; color: darkslategray;}
+
+h2 {font-family:'Times New Roman', Times, serif; font-size: 40px; color: darkslategray;}
+
+h3 {font-family:'Times New Roman', Times, serif; font-size: 40px; color: darkslategray;}
+
+a:link {color: blue;}
+
+a:visited {color: purple;}
+
+hr {height: 3px; width: 75%; color: black; background-color: rgb(34, 46, 46);}
+
+th {background-color: rgb(179, 174, 174);}
+
+td {background-color: rgb(143, 138, 138);}
+
+.container {
+    box-sizing: border-box;
+    width: 56rem;
+    margin: 3rem auto;
+}
+
+.title{
+    border-bottom: 1px dotted #bbbbbb;
+    width: 25rem;
+    margin-bottom: 4rem;
+
+
+}
+
+.section {
+    margin-bottom: 3rem;
+
+}
+
+.header{
+    position: sticky;
+    top: -15px;
+    padding-top: 15px;
+    opacity: 1;
+    background-color: white;
+}
+/* Jonah helped me with site structure */
